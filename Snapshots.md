@@ -57,4 +57,24 @@ Then change your dependencies to the snapshot version:
 </dependency>
 ```
 
+### Building snapshots locally
+
+If you want to get the same files that would be released execute this command:
+
+```groovy
+./gradlew clean buildArchives uploadArchives --stacktrace --info -PSNAPSHOT_REPOSITORY_URL=file:///Users/Pich/Documents/work/repo -PRELEASE_REPOSITORY_URL=file:///Users/Pich/Documents/work/repo
+```
+
+Then change your dependencies to the local snapshot version:
+
+```groovy
+repositories {
+  maven { name 'android-downloader-local'; url '/Users/Pich/Documents/work/repo' }
+}
+dependencies {
+  compile 'cn.woblog.android:downloader:x.y.z-SNAPSHOT'
+}
+```
+
+
 [1]: https://oss.sonatype.org/content/repositories/snapshots/cn/woblog/android/downloader/
