@@ -7,7 +7,6 @@
 &#8194;[Building snapshots locally][22]
 
 
-
 [10]:https://github.com/lifengsofts/AndroidDownloader/wiki
 
 [20]:https://github.com/lifengsofts/AndroidDownloader/wiki/Snapshots
