@@ -1,6 +1,8 @@
 [Home][10]
 
-[Snapshots][20]
+[Configuration][30]
+
+[Snapshots][100]
 
 &#8194;[Obtaining Snapshots][21]
 
@@ -9,6 +11,8 @@
 
 [10]:https://github.com/lifengsofts/AndroidDownloader/wiki
 
-[20]:https://github.com/lifengsofts/AndroidDownloader/wiki/Snapshots
-[21]:https://github.com/lifengsofts/AndroidDownloader/wiki/Snapshots#obtaining-snapshots
-[22]:https://github.com/lifengsofts/AndroidDownloader/wiki/Snapshots#building-snapshots-locally
+[30]:https://github.com/lifengsofts/AndroidDownloader/wiki/Configuration
+
+[100]:https://github.com/lifengsofts/AndroidDownloader/wiki/Snapshots
+[101]:https://github.com/lifengsofts/AndroidDownloader/wiki/Snapshots#obtaining-snapshots
+[102]:https://github.com/lifengsofts/AndroidDownloader/wiki/Snapshots#building-snapshots-locally
