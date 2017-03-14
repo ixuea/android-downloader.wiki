@@ -51,9 +51,9 @@ Then change your dependencies to the snapshot version:
 
 ```groovy
 <dependency>
-  <groupId>com.github.bumptech.glide</groupId>
-  <artifactId>glide</artifactId>
-  <version>3.8.0-SNAPSHOT</version>
+  <groupId>cn.woblog.android</groupId>
+  <artifactId>downloader</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
 </dependency>
 ```
 
