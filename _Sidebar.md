@@ -4,9 +4,9 @@
 
 [Snapshots][100]
 
-&#8194;[Obtaining Snapshots][21]
+&#8194;[Obtaining Snapshots][101]
 
-&#8194;[Building snapshots locally][22]
+&#8194;[Building snapshots locally][102]
 
 
 [10]:https://github.com/lifengsofts/AndroidDownloader/wiki
